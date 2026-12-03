@@ -1,4 +1,4 @@
-﻿/* hallmark: 2.0.0 | theme: slsu-bsn-original | mode: bespoke */
+/* hallmark: 2.0.0 | theme: slsu-bsn-original | mode: bespoke */
 /* critique: 0 FAIL target; 100% distinct from BS Architecture — organic rounded geometry, Fraunces + Plus Jakarta Sans, mirrored split hero, zero chamfers/marquee/cursor */
 
 :root {
@@ -255,11 +255,12 @@ ul, ol { list-style: none; }
 .member-card:hover { transform: translateY(-4px); }
 .tile {
   position: relative; aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden;
-  background: var(--tint); border: 1px solid var(--line);
-  display: grid; place-items: center; margin-bottom: 16px;
+  background: #ffffff; border: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: center; padding: 18px;
+  margin-bottom: 16px;
   transition: background-color 0.3s, border-color 0.3s;
 }
-.tile img { width: 76%; height: 76%; object-fit: contain; }
+.tile img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
 .tile img + .tile-ph { display: none; }
 .tile-ph { font-family: var(--serif); font-size: 44px; font-weight: 600; color: var(--navy); }
 .tile.is-dark { background: var(--navy); border-color: var(--navy-2); }

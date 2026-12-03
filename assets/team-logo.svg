@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1080"
+   height="750"
+   viewBox="0 0 360 250"
+   version="1.1"
+   id="svg9"
+   sodipodi:docname="Pleiades_Creative_Collective.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs9" />
+  <sodipodi:namedview
+     id="namedview9"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.82083333"
+     inkscape:cx="679.18782"
+     inkscape:cy="341.72589"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg9" />
+  <path
+     d="m 166,14 h 28 V 52 L 180,67 166,52 Z"
+     fill="#b85c4a"
+     id="path1"
+     style="fill:#ffc928;fill-opacity:1" />
+  <path
+     d="m 229.90851,31.292625 17.45771,21.891281 -29.7096,23.692613 -20.45633,-1.593294 2.99862,-20.297988 z"
+     fill="#3d3045"
+     id="path2" />
+  <path
+     d="M 256.23488,92.040063 250.0043,119.33805 212.95703,110.88225 201.44841,93.895447 219.18762,83.58427 Z"
+     fill="#3d3045"
+     id="path3" />
+  <path
+     d="m 225.15485,150.49828 -25.22713,12.14875 -16.48758,-34.23682 6.1053,-19.5889 19.12183,7.44016 z"
+     fill="#3d3045"
+     id="path4" />
+  <path
+     d="m 160.07226,162.64704 -25.22712,-12.14875 16.48758,-34.23681 19.12182,-7.44016 6.10531,19.5889 z"
+     fill="#3d3045"
+     id="path5" />
+  <path
+     d="m 109.9957,119.33806 -6.23059,-27.297978 37.04726,-8.455793 17.73922,10.311177 -11.50863,16.986804 z"
+     fill="#3d3045"
+     id="path6" />
+  <path
+     d="m 112.63378,53.183902 17.45772,-21.891282 29.70959,23.692613 2.99862,20.297988 -20.45633,1.593293 z"
+     fill="#3d3045"
+     id="path7" />
+  <text
+     x="180"
+     y="199"
+     font-family="Montserrat, sans-serif"
+     font-weight="700"
+     font-size="36px"
+     letter-spacing="4"
+     id="text7"
+     style="text-anchor:middle;fill:#3d3045">PLEIADES</text>
+  <text
+     x="180"
+     y="218"
+     font-family="Montserrat, sans-serif"
+     font-size="9px"
+     letter-spacing="3.6"
+     id="text8"
+     style="text-anchor:middle;fill:#3d3045">CREATIVE COLLECTIVE</text>
+  <text
+     x="180"
+     y="239"
+     font-family="Lora, Georgia, serif"
+     font-style="italic"
+     font-size="12px"
+     id="text9"
+     style="text-anchor:middle;fill:#3d3045">Connected by Design.</text>
+</svg>
