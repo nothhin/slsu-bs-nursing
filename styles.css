@@ -234,14 +234,15 @@ ul, ol { list-style: none; }
 .admit-cta p { font-size: 15px; color: var(--on-navy-80); margin-bottom: 24px; }
 
 /* About Us (Pleiades Creative Collective — Nursing-Native Rounded Style) */
-.about-hero { padding: 48px 0 64px; background: linear-gradient(180deg, var(--tint) 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
+.about-hero { padding: 28px 0 44px; background: linear-gradient(180deg, var(--tint) 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
 .about-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; align-items: center; }
 .about-logo-card {
   border-radius: 20px; background: var(--bg); border: 1px solid var(--line);
-  padding: 28px; aspect-ratio: 4 / 3; display: grid; place-items: center;
+  padding: 20px; width: 100%; max-width: 420px; height: clamp(270px, 32vw, 360px);
+  margin-left: auto; display: grid; place-items: center;
 }
 .about-logo-card img { width: 100%; height: 100%; object-fit: contain; }
-.about-caption { margin-top: 10px; font-size: 13px; color: var(--muted); }
+.about-caption { margin-top: 10px; font-size: 13px; color: var(--muted); text-align: right; }
 
 .team-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 36px; flex-wrap: wrap; }
 .surface-toggle { display: inline-flex; background: var(--tint); border: 1px solid var(--line); padding: 4px; border-radius: 999px; gap: 4px; }
