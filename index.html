@@ -7,17 +7,17 @@
   <title>BS in Nursing — Southern Leyte State University</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Top Institutional Launch Strip -->
-  <div class="launch-strip" role="region" aria-label="Program launch announcement">
-    <div class="wrap">
-      <div class="launch-announce">
-        <span class="launch-dot" aria-hidden="true"></span>
-        <span><strong>New Degree at SLSU</strong> · Bachelor of Science in Nursing <span class="hide-sm">· AY 2026–2027</span></span>
+  <!-- Top Utility Bar + 3-Way Switcher -->
+  <div class="top-bar" role="region" aria-label="Program announcement and prototype switcher">
+    <div class="wrap top-bar-inner">
+      <div class="top-bar-note">
+        <span class="top-dot" aria-hidden="true"></span>
+        <span><strong>New Degree at SLSU</strong> · Bachelor of Science in Nursing <span class="hide-sm">· Main Campus, Sogod</span></span>
       </div>
       <nav class="ui-switch" aria-label="BSN UI Prototype Switcher">
         <a href="index.html" aria-current="page">UI 01 · Split</a>
@@ -27,36 +27,24 @@
     </div>
   </div>
 
-  <!-- Page transition curtain -->
-  <div class="curtain" aria-hidden="true">
-    <img src="assets/program-logo.png" alt="" />
-  </div>
-
-  <!-- Scroll progress & custom cursor -->
-  <div class="progress" aria-hidden="true"></div>
-  <div class="cursor" aria-hidden="true"><span>View</span></div>
-
   <!-- Navigation -->
   <header class="nav">
-    <div class="wrap">
+    <div class="wrap nav-inner">
       <a href="index.html" class="brand">
         <img src="assets/program-logo.png" alt="SLSU Bachelor of Science in Nursing Seal" />
-        <span class="brand-name">BS Nursing<small>Southern Leyte State University</small></span>
+        <span class="brand-name">BS in Nursing<small>Southern Leyte State University</small></span>
       </a>
       <nav aria-label="Main">
         <ul class="nav-links">
-          <li><a href="index.html" aria-current="page" data-text="Program"><span>Program</span></a></li>
-          <li><a href="#overview" data-text="Overview"><span>Overview</span></a></li>
-          <li><a href="#curriculum" data-text="Curriculum"><span>Curriculum</span></a></li>
-          <li><a href="#careers" data-text="Careers"><span>Careers</span></a></li>
-          <li><a href="about.html" data-text="About Us"><span>About Us</span></a></li>
+          <li><a href="index.html" aria-current="page">Program</a></li>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#curriculum">Curriculum</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="about.html">About Us</a></li>
         </ul>
       </nav>
       <div class="nav-actions">
-        <button type="button" class="btn btn-sm btn-outline-nav" data-open-apply>
-          <span class="btn-label" data-text="Apply Now"><span>Apply Now</span></span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-        </button>
+        <button type="button" class="btn btn-sm" data-open-apply>Apply Now →</button>
         <button type="button" class="nav-burger" aria-label="Toggle menu" aria-expanded="false" data-menu-toggle>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
         </button>
@@ -72,283 +60,197 @@
       <li><a href="#careers">Careers</a></li>
       <li><a href="about.html">About Us</a></li>
     </ul>
-    <button type="button" class="btn btn-light" data-open-apply>
-      <span class="btn-label" data-text="Apply Now"><span>Apply Now</span></span>
-    </button>
+    <button type="button" class="btn btn-light" data-open-apply>Apply Now →</button>
   </div>
 
   <main>
-    <!-- Monumental BSN Launch Hero -->
-    <section class="l-hero">
-      <div class="wrap l-hero-grid">
-        <div>
-          <div class="l-kicker">
-            <b>NEW COURSE</b>
-            <span>SLSU Main Campus, Sogod · AY 2026–2027</span>
-          </div>
-          <h1 class="l-title">
-            <span class="line"><span>BS in</span></span>
-            <span class="line"><span><span class="accent">Nursing</span></span></span>
-          </h1>
-          <p class="l-tagline">
-            Shape a Healthier <span>Tomorrow.</span>
-          </p>
-          <p class="l-lead">
-            Southern Leyte State University introduces its proposed four-year Bachelor of Science in Nursing—preparing compassionate, competent, and ethical nurses through classroom mastery, clinical laboratories, and community immersion.
-          </p>
-          <div class="l-actions">
-            <button type="button" class="btn" data-open-apply>
-              <span class="btn-label" data-text="Apply Now"><span>Apply Now</span></span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-            </button>
-            <a href="#overview" class="btn-secondary">
-              <span>Learn More</span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-            </a>
-          </div>
-          <div class="l-facts">
-            <div><strong>4 Years</strong><span>Degree Track</span></div>
-            <div><strong>4 Pillars</strong><span>Core Foundations</span></div>
-            <div><strong>3 Pathways</strong><span>Career Tracks</span></div>
-            <div><strong>PNLE Ready</strong><span>Licensure Path</span></div>
-          </div>
-        </div>
-
-        <!-- Right: Interactive Clinical Environment Stage -->
-        <div class="l-stage-wrap">
-          <div class="l-stage cut" data-cursor="view">
+    <!-- Mirrored Split Hero (Interactive Clinical Stage LEFT, Course Launch RIGHT) -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="stage-col">
+          <div class="stage-card">
             <img id="bsn-stage-img" src="assets/hero-nursing.jpg" alt="Filipino nursing students checking vital signs in a sunlit clinical simulation laboratory" />
-            <div class="l-stage-badge">
-              <span id="bsn-stage-tag">01 / CLINICAL SIMULATION LAB</span>
-              <strong id="bsn-stage-title">Learn to Care. Lead with Compassion.</strong>
+            <div class="stage-pill">
+              <div>
+                <span id="bsn-stage-tag">01 · Clinical Simulation Lab</span>
+                <strong id="bsn-stage-title">Learn to Care. Lead with Compassion.</strong>
+              </div>
             </div>
           </div>
 
-          <div class="l-stage-tabs" role="group" aria-label="Preview BSN learning environments">
-            <button type="button" class="l-stage-tab" aria-pressed="true"
+          <div class="stage-tabs" role="group" aria-label="Preview BSN learning environments">
+            <button type="button" class="stage-tab" aria-pressed="true"
               data-stage-img="assets/hero-nursing.jpg"
-              data-stage-tag="01 / CLINICAL SIMULATION LAB"
+              data-stage-tag="01 · Clinical Simulation Lab"
               data-stage-title="Learn to Care. Lead with Compassion.">
               <span>01</span><strong>Clinical Lab</strong>
             </button>
-            <button type="button" class="l-stage-tab" aria-pressed="false"
+            <button type="button" class="stage-tab" aria-pressed="false"
               data-stage-img="assets/community-health.jpg"
-              data-stage-tag="02 / BARANGAY IMMERSION"
+              data-stage-tag="02 · Barangay Immersion"
               data-stage-title="Community &amp; Public Health Service">
               <span>02</span><strong>Community Care</strong>
             </button>
-            <button type="button" class="l-stage-tab" aria-pressed="false"
+            <button type="button" class="stage-tab" aria-pressed="false"
               data-stage-img="assets/nursing-study.jpg"
-              data-stage-tag="03 / EVIDENCE-BASED PRACTICE"
+              data-stage-tag="03 · Evidence-Based Practice"
               data-stage-title="Nursing Research &amp; Leadership">
               <span>03</span><strong>Study &amp; Research</strong>
             </button>
           </div>
         </div>
+
+        <div>
+          <span class="hero-badge"><b>New Course</b> SLSU Main Campus, Sogod · AY 2026–2027</span>
+          <h1 class="hero-title">Bachelor of Science in <em>Nursing</em></h1>
+          <p class="hero-tagline">Shape a Healthier <span>Tomorrow.</span></p>
+          <p class="hero-lead just">
+            Southern Leyte State University introduces its proposed four-year nursing degree—preparing compassionate, competent, and ethical nurses through classroom mastery, clinical laboratories, and rural community immersion.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn" data-open-apply>Apply Now →</button>
+            <a href="#overview" class="btn-outline">Learn More ↓</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Kinetic Launch Marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>New at SLSU <i></i> <em>BS Nursing</em> <i></i> Care · Compassion · Service <i></i> <em>Shape a Healthier Tomorrow</em> <i></i></span>
-        <span>New at SLSU <i></i> <em>BS Nursing</em> <i></i> Care · Compassion · Service <i></i> <em>Shape a Healthier Tomorrow</em> <i></i></span>
+    <!-- Calm Clinical Trust Strip -->
+    <div class="trust-strip" aria-label="Program highlights">
+      <div class="wrap trust-grid">
+        <div class="trust-item"><strong>4 Yrs</strong><span>Baccalaureate Degree</span></div>
+        <div class="trust-item"><strong>4 Pillars</strong><span>Core Nursing Foundations</span></div>
+        <div class="trust-item"><strong>3 Paths</strong><span>Clinical &amp; Public Health Careers</span></div>
+        <div class="trust-item"><strong>PNLE</strong><span>Licensure-Aligned Training</span></div>
       </div>
     </div>
 
     <!-- 01 · Program Overview -->
-    <section id="overview" class="section">
-      <div class="wrap grid overview">
-        <div class="overview-media">
-          <figure class="cut" data-reveal data-cursor="view">
-            <img src="assets/lab-clinical.jpg" alt="Clinical stethoscope, nursing assessment chart, and anatomical heart model on a sunlit laboratory desk" />
+    <section id="overview" class="section section-tint">
+      <div class="wrap">
+        <div class="overview-top">
+          <div>
+            <p class="kicker">01 · Program Overview</p>
+            <h2 class="h2">Care with Skill. Lead with <em>Compassion.</em></h2>
+            <p class="sec-intro just">
+              The proposed Bachelor of Science in Nursing at Southern Leyte State University prepares ethical, patient-centered nurses ready to serve individuals, families, and communities across Southern Leyte and beyond.
+            </p>
+          </div>
+          <figure class="overview-photo">
+            <img src="assets/lab-clinical.jpg" alt="Clinical stethoscope and nursing assessment clipboard beside an anatomical heart model" />
           </figure>
-          <figcaption>Fig. 01 — Clinical Skills &amp; Health Assessment Laboratory</figcaption>
         </div>
 
-        <div class="overview-body">
-          <div class="eyebrow" data-reveal><b>01</b><span>Program Overview · Calling to Career</span></div>
-          <h2 class="display h-l" data-reveal>
-            <span class="line"><span>Care with Skill.</span></span>
-            <span class="line"><span>Lead with <span class="accent">Heart.</span></span></span>
-          </h2>
-
-          <div class="tabs" role="tablist" aria-label="Program overview">
-            <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-care" id="tab-care">Patient-Centered Care</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-clinical" id="tab-clinical">Clinical Mastery</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-community" id="tab-community">Community Health</button>
-            <span class="tab-ink" aria-hidden="true"></span>
-          </div>
-
-          <div class="tab-panel is-active" role="tabpanel" id="panel-care" aria-labelledby="tab-care">
-            <h3>Guided by SLSU’s Eight Core Values.</h3>
-            <p>
-              The proposed Bachelor of Science in Nursing at Southern Leyte State University prepares compassionate, competent, and ethical nurses who respond to the health needs of individuals, families, and communities.
-            </p>
-            <ul>
-              <li><b>01</b><div><strong>Holistic Human Dignity</strong><span>Every nursing action is grounded in empathy, ethical integrity, and respect for patient well-being.</span></div></li>
-              <li><b>02</b><div><strong>Safe, Evidence-Based Practice</strong><span>Combine biomedical sciences with clinical reasoning to make confident bedside decisions.</span></div></li>
-              <li><b>03</b><div><strong>Service to Southern Leyte</strong><span>Strengthen local healthcare capacity across rural health units and regional hospitals.</span></div></li>
-            </ul>
-          </div>
-
-          <div class="tab-panel" role="tabpanel" id="panel-clinical" aria-labelledby="tab-clinical" hidden>
-            <h3>Hands-On Skills Lab to Hospital Ward.</h3>
-            <p>
-              Through structured laboratory simulations and supervised hospital duties, students develop precision in health assessment, nursing procedures, and safe medication administration.
-            </p>
-            <ul>
-              <li><b>01</b><div><strong>Anatomy &amp; Health Assessment</strong><span>Master physical examination, vital signs monitoring, and early clinical warning detection.</span></div></li>
-              <li><b>02</b><div><strong>Safe Medication &amp; Procedures</strong><span>Practice sterile technique, wound care, and dosage accuracy in guided simulation labs.</span></div></li>
-              <li><b>03</b><div><strong>PNLE Licensure Readiness</strong><span>Progressive clinical evaluations aligned with Philippine Nurse Licensure Examination standards.</span></div></li>
-            </ul>
-          </div>
-
-          <div class="tab-panel" role="tabpanel" id="panel-community" aria-labelledby="tab-community" hidden>
-            <h3>Serving Barangays &amp; Public Health Centers.</h3>
-            <p>
-              Nursing extends beyond hospital walls. Field immersions connect students directly with Southern Leyte barangays to champion preventive healthcare, maternal wellness, and public health education.
-            </p>
-            <ul>
-              <li><b>01</b><div><strong>Barangay Health Immersion</strong><span>Conduct family health assessments, immunization drives, and blood-pressure screenings.</span></div></li>
-              <li><b>02</b><div><strong>Disease Prevention &amp; Wellness</strong><span>Design culturally grounded health education campaigns for rural and coastal communities.</span></div></li>
-              <li><b>03</b><div><strong>Disaster &amp; Emergency Readiness</strong><span>Train in rapid triage and resilient community health response for Eastern Visayas.</span></div></li>
-            </ul>
-          </div>
+        <div class="care-cards">
+          <article class="care-card">
+            <b>Patient-Centered</b>
+            <h3>Holistic Human Dignity</h3>
+            <p class="just">Every clinical decision is anchored in empathy, cultural respect, and SLSU’s eight institutional core values.</p>
+          </article>
+          <article class="care-card">
+            <b>Hands-On Labs</b>
+            <h3>Clinical &amp; Assessment Mastery</h3>
+            <p class="just">Build precision in vital signs, safe medication handling, and hospital procedures through guided simulation labs.</p>
+          </article>
+          <article class="care-card">
+            <b>Field Service</b>
+            <h3>Community Health Immersion</h3>
+            <p class="just">Serve directly in Southern Leyte barangays and rural health centers to advance prevention and public wellness.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 02 · 4-Year Nursing Roadmap Accordion -->
-    <section id="roadmap" class="section" style="padding-top: 0;">
+    <!-- 02 · Four-Year Academic Progression -->
+    <section id="roadmap" class="section">
       <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="eyebrow" data-reveal><b>02</b><span>Four-Year Journey</span></div>
-            <h2 class="display h-l" data-reveal>
-              <span class="line"><span>From Calling</span></span>
-              <span class="line"><span>to <span class="accent">Practice.</span></span></span>
-            </h2>
-          </div>
-          <p class="p-l" data-reveal>Hover or click any year below to see how SLSU Nursing students progress from foundational sciences to clinical leadership.</p>
-        </div>
+        <p class="kicker">02 · Four-Year Progression</p>
+        <h2 class="h2">From Calling to <em>Clinical Practice.</em></h2>
+        <p class="sec-intro just">A structured four-year curriculum guiding incoming freshmen from foundational biomedical sciences to intensive hospital practicum.</p>
 
-        <div class="l-journey" id="bsn-journey" data-reveal>
-          <button type="button" class="l-year is-active" aria-expanded="true">
-            <img src="assets/lab-clinical.jpg" alt="" />
-            <div class="l-year-top"><span>Year 01</span><span>Foundations</span></div>
-            <div class="l-year-body">
-              <h3>Sciences &amp; Care Ethics</h3>
-              <p>Build mastery in anatomy, physiology, biochemistry, nursing theory, and the ethical principles that anchor patient care.</p>
-            </div>
-          </button>
-          <button type="button" class="l-year" aria-expanded="false">
-            <img src="assets/hero-nursing.jpg" alt="" />
-            <div class="l-year-top"><span>Year 02</span><span>Clinical Lab</span></div>
-            <div class="l-year-body">
-              <h3>Assessment &amp; Maternal Care</h3>
-              <p>Practice physical health assessment, pharmacology, safe medication administration, and maternal-child nursing.</p>
-            </div>
-          </button>
-          <button type="button" class="l-year" aria-expanded="false">
-            <img src="assets/community-health.jpg" alt="" />
-            <div class="l-year-top"><span>Year 03</span><span>Immersion</span></div>
-            <div class="l-year-body">
-              <h3>Medical-Surgical &amp; Community</h3>
-              <p>Rotate through hospital wards and Southern Leyte barangay health centers, leading wellness and disease-prevention care.</p>
-            </div>
-          </button>
-          <button type="button" class="l-year" aria-expanded="false">
-            <img src="assets/nursing-study.jpg" alt="" />
-            <div class="l-year-top"><span>Year 04</span><span>Leadership</span></div>
-            <div class="l-year-body">
-              <h3>Practicum, Research &amp; PNLE</h3>
-              <p>Complete intensive critical-care duty, nursing leadership and research defense, and comprehensive PNLE preparation.</p>
-            </div>
-          </button>
+        <div class="timeline">
+          <article class="step">
+            <div class="step-badge">01</div>
+            <span>Year One</span>
+            <h3>Foundations &amp; Ethics</h3>
+            <p class="just">Anatomy, physiology, biochemistry, nursing theory, and patient-centered care ethics.</p>
+          </article>
+          <article class="step">
+            <div class="step-badge">02</div>
+            <span>Year Two</span>
+            <h3>Skills Lab &amp; Maternal</h3>
+            <p class="just">Health assessment, pharmacology, safe medication administration, and maternal-child care.</p>
+          </article>
+          <article class="step">
+            <div class="step-badge">03</div>
+            <span>Year Three</span>
+            <h3>Hospital &amp; Barangay</h3>
+            <p class="just">Medical-surgical ward rotations paired with Southern Leyte barangay public health immersion.</p>
+          </article>
+          <article class="step">
+            <div class="step-badge">04</div>
+            <span>Year Four</span>
+            <h3>Leadership &amp; PNLE</h3>
+            <p class="just">Intensive critical-care practicum, nursing research defense, and PNLE licensure preparation.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- 03 · Four Core Curriculum Pillars -->
-    <section id="curriculum" class="section" style="padding-top: 40px;">
+    <section id="curriculum" class="section section-tint">
       <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="eyebrow" data-reveal><b>03</b><span>Core Curriculum Pillars</span></div>
-            <h2 class="display h-l" data-reveal>
-              <span class="line"><span>Four Pillars of</span></span>
-              <span class="line"><span><span class="accent">Nursing.</span></span></span>
-            </h2>
-          </div>
-          <p class="p-l" data-reveal>The proposed curriculum is organized around four foundations that turn scientific knowledge into compassionate practice.</p>
-        </div>
+        <p class="kicker">03 · Core Curriculum Pillars</p>
+        <h2 class="h2">Four Pillars of <em>Nursing Education.</em></h2>
+        <p class="sec-intro just">The proposed curriculum is organized around four foundations that turn scientific knowledge into compassionate clinical practice.</p>
 
-        <div class="pillars">
-          <article class="pillar" data-reveal data-hover="0">
-            <span class="pillar-no">01</span>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span>PILLAR 01</span>
             <h3>Foundations of Care</h3>
-            <p>Anatomy, physiology, nursing theory, and the ethics that anchor every patient interaction.</p>
-            <span class="pillar-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            <p class="just">Anatomy, physiology, nursing theory, and the ethics that anchor every patient interaction.</p>
           </article>
-          <article class="pillar" data-reveal data-hover="1">
-            <span class="pillar-no">02</span>
+          <article class="pillar-card">
+            <span>PILLAR 02</span>
             <h3>Clinical &amp; Assessment Skills</h3>
-            <p>Hands-on laboratory and hospital practice in health assessment, procedures, and safe medication handling.</p>
-            <span class="pillar-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            <p class="just">Hands-on laboratory and hospital practice in health assessment, procedures, and safe medication handling.</p>
           </article>
-          <article class="pillar" data-reveal data-hover="2">
-            <span class="pillar-no">03</span>
+          <article class="pillar-card">
+            <span>PILLAR 03</span>
             <h3>Community Health Learning</h3>
-            <p>Field immersion in barangays and health centers to promote prevention, wellness, and public health.</p>
-            <span class="pillar-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            <p class="just">Field immersion in barangays and health centers to promote prevention, wellness, and public health.</p>
           </article>
-          <article class="pillar" data-reveal data-hover="3">
-            <span class="pillar-no">04</span>
+          <article class="pillar-card">
+            <span>PILLAR 04</span>
             <h3>Leadership &amp; Research</h3>
-            <p>Evidence-based practice, management, and critical thinking for tomorrow’s nurse leaders.</p>
-            <span class="pillar-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+            <p class="just">Evidence-based practice, healthcare unit management, and critical thinking for tomorrow’s nurse leaders.</p>
           </article>
         </div>
-      </div>
-
-      <div class="hover-img" aria-hidden="true">
-        <img src="assets/lab-clinical.jpg" alt="" />
-        <img src="assets/hero-nursing.jpg" alt="" />
-        <img src="assets/community-health.jpg" alt="" />
-        <img src="assets/nursing-study.jpg" alt="" />
       </div>
     </section>
 
     <!-- 04 · Career Opportunities -->
-    <section id="careers" class="section on-navy">
+    <section id="careers" class="navy-band">
       <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="eyebrow" data-reveal><b>04</b><span>Career Opportunities</span></div>
-            <h2 class="display h-l" data-reveal>
-              <span class="line"><span>Where Your</span></span>
-              <span class="line"><span>Calling <span class="accent">Leads.</span></span></span>
-            </h2>
-          </div>
-          <p class="p-l" data-reveal>Three impactful nursing pathways preparing graduates for local hospitals, rural health units, and global healthcare leadership.</p>
-        </div>
+        <p class="kicker">04 · Career Opportunities</p>
+        <h2 class="h2">Where Your Calling <em>Can Take You.</em></h2>
+        <p class="sec-intro just">Graduates step into high-impact clinical, community, and academic nursing roles locally and globally.</p>
 
         <div class="careers">
-          <article class="career cut" data-reveal>
-            <span class="career-no">01</span>
+          <article class="career">
+            <span>Pathway 01</span>
             <h3>Hospital &amp; Clinical Care</h3>
-            <p>Serve as a staff nurse, specialty ward nurse, or emergency and critical care professional in public and private medical centers.</p>
+            <p class="just">Serve as a staff nurse, specialty ward nurse, or emergency and critical care professional in public and private medical centers.</p>
           </article>
-          <article class="career cut" data-reveal style="--d: .08s">
-            <span class="career-no">02</span>
+          <article class="career">
+            <span>Pathway 02</span>
             <h3>Community &amp; Public Health</h3>
-            <p>Lead rural health units, barangay wellness programs, maternal care clinics, and preventive public health campaigns.</p>
+            <p class="just">Lead rural health units, barangay health programs, maternal care clinics, and preventive disease campaigns.</p>
           </article>
-          <article class="career cut" data-reveal style="--d: .16s">
-            <span class="career-no">03</span>
+          <article class="career">
+            <span>Pathway 03</span>
             <h3>Nursing Education &amp; Research</h3>
-            <p>Advance nursing science as a clinical instructor, healthcare researcher, or graduate specialist shaping the next generation of nurses.</p>
+            <p class="just">Advance healthcare as a clinical instructor, nursing science researcher, or graduate specialist.</p>
           </article>
         </div>
       </div>
@@ -356,58 +258,48 @@
 
     <!-- 05 · Admissions -->
     <section id="admissions" class="section">
-      <div class="wrap grid admit">
-        <div class="admit-list">
-          <div class="eyebrow" data-reveal><b>05</b><span>Admissions · AY 2026–2027</span></div>
-          <h2 class="display h-l" data-reveal>
-            <span class="line"><span>Start Your</span></span>
-            <span class="line"><span><span class="accent">Journey.</span></span></span>
-          </h2>
-          <ul>
-            <li data-reveal><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Form 138 / Senior High School Report Card</li>
-            <li data-reveal style="--d: .06s"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>PSA Birth Certificate</li>
-            <li data-reveal style="--d: .12s"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>2×2 ID Photos (2 pcs)</li>
-            <li data-reveal style="--d: .18s"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Certificate of Good Moral Character</li>
-            <li data-reveal style="--d: .24s"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Passing SLSU Entrance Examination</li>
-          </ul>
-        </div>
-
-        <aside class="admit-card cut" data-reveal style="--d: .15s">
+      <div class="wrap">
+        <div class="admit-box">
           <div>
-            <div class="eyebrow"><b>Proposed BSN</b><span>SLSU Main Campus, Sogod</span></div>
-            <h3>Enroll<br />Now.</h3>
-            <p>Explore the proposed Bachelor of Science in Nursing program and take your first step toward a career of compassionate service.</p>
+            <p class="kicker">05 · Admissions · AY 2026–2027</p>
+            <h2 class="h2">Start Your <em>Journey.</em></h2>
+            <ul class="req-list">
+              <li><b>01</b>Form 138 / Senior High School Report Card</li>
+              <li><b>02</b>PSA Birth Certificate</li>
+              <li><b>03</b>2×2 Identification Photographs (2 pcs)</li>
+              <li><b>04</b>Certificate of Good Moral Character</li>
+              <li><b>05</b>Passing Score in the SLSU Entrance Exam</li>
+            </ul>
           </div>
-          <button type="button" class="btn btn-light" data-open-apply>
-            <span class="btn-label" data-text="Apply Now"><span>Apply Now</span></span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-          </button>
-        </aside>
+          <aside class="admit-cta">
+            <p class="kicker" style="color: var(--teal-light);">Proposed BSN Program</p>
+            <h3>Your Future Starts Here.</h3>
+            <p class="just">Explore the proposed Bachelor of Science in Nursing program and take the first step in this interactive campaign.</p>
+            <button type="button" class="btn btn-light" data-open-apply>Enroll Now →</button>
+          </aside>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Clean University Healthcare Footer -->
   <footer class="footer">
     <div class="wrap">
-      <div class="footer-top">
-        <h2 class="display">Shape a Healthier <span class="accent">Tomorrow.</span></h2>
-        <button type="button" class="btn btn-light" data-open-apply>
-          <span class="btn-label" data-text="Apply Now"><span>Apply Now</span></span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-        </button>
-      </div>
-
-      <div class="footer-cols">
+      <div class="footer-grid">
         <div>
-          <h4>Southern Leyte State University</h4>
-          <p>Main Campus, San Roque, Sogod, Southern Leyte<br />president@southernleytestateu.edu.ph<br />www.southernleytestateu.edu.ph</p>
+          <div class="footer-brand">
+            <img src="assets/slsu-seal.png" alt="Southern Leyte State University Seal" />
+            <div>
+              <strong>Southern Leyte State University</strong>
+              <span>Main Campus, San Roque, Sogod, Southern Leyte</span>
+            </div>
+          </div>
+          <p>president@southernleytestateu.edu.ph · www.southernleytestateu.edu.ph</p>
         </div>
         <div>
           <h4>Explore</h4>
           <ul>
             <li><a href="#overview">Program Overview</a></li>
-            <li><a href="#roadmap">4-Year Journey</a></li>
             <li><a href="#curriculum">Curriculum</a></li>
             <li><a href="#careers">Careers</a></li>
             <li><a href="about.html">About Us (Pleiades)</a></li>
@@ -418,70 +310,47 @@
           <p>Pleiades Creative Collective<br />EC AH 05 — Graphic Design<br />Proposed BSN Prototype · AY 2026–2027</p>
         </div>
       </div>
-
-      <div class="footer-word" aria-hidden="true">SLSU <span>BSN.</span></div>
-
       <div class="footer-values">
         Excellence · Service · Leadership and Good Governance · Innovation · Social Responsibility · Integrity · Professionalism · Spirituality
       </div>
-
       <div class="footer-base">
-        <span>Academic design prototype · Proposed Bachelor of Science in Nursing · Campaign by Pleiades Creative Collective</span>
-        <a href="#" class="to-top">
-          Back to top
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-        </a>
+        <span>Academic design prototype · Proposed Bachelor of Science in Nursing · Not an official admissions website.</span>
+        <a href="about.html" style="color: var(--teal-light); font-weight: 700;">Meet Pleiades Creative Collective →</a>
       </div>
     </div>
   </footer>
 
   <!-- Apply Modal -->
   <div class="modal-backdrop" id="apply-modal" role="dialog" aria-modal="true" aria-labelledby="apply-title">
-    <div class="modal-dialog cut">
+    <div class="modal-dialog">
       <div class="modal-header">
         <div>
           <h3 id="apply-title">Apply to BS Nursing</h3>
-          <p>Demonstration of the proposed BSN application flow at SLSU.</p>
+          <p style="font-size: 13px; color: var(--muted);">Interactive campaign demonstration · No data is stored.</p>
         </div>
         <button type="button" class="modal-close" data-close-apply aria-label="Close">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
-
       <div id="apply-form-wrap">
         <form id="apply-form" class="form-grid">
+          <div class="form-field"><label for="applicant-name">Full Name</label><input id="applicant-name" type="text" placeholder="Juan Dela Cruz" required /></div>
+          <div class="form-field"><label for="applicant-email">Email Address</label><input id="applicant-email" type="email" placeholder="name@example.com" required /></div>
           <div class="form-field">
-            <label for="applicant-name">Full name</label>
-            <input id="applicant-name" type="text" autocomplete="name" placeholder="Juan Dela Cruz" required />
-          </div>
-          <div class="form-field">
-            <label for="applicant-email">Email address</label>
-            <input id="applicant-email" type="email" autocomplete="email" placeholder="name@example.com" required />
-          </div>
-          <div class="form-field">
-            <label for="applicant-type">Applicant type</label>
+            <label for="applicant-type">Applicant Type</label>
             <select id="applicant-type" required>
               <option>Incoming first-year</option>
               <option>Transferee</option>
               <option>Shifter</option>
             </select>
           </div>
-          <button type="submit" class="btn">
-            <span class="btn-label" data-text="Submit Application"><span>Submit Application</span></span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-          </button>
+          <button type="submit" class="btn" style="width: 100%;">Submit Application</button>
         </form>
       </div>
-
       <div id="apply-success-wrap" class="form-success" hidden>
-        <div class="success-mark">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <h4>Thank You,<br /><span id="confirm-applicant-name">Applicant</span>.</h4>
-        <p>You have completed the prototype application flow as an <strong id="confirm-applicant-type">Incoming first-year</strong> applicant. No personal information is stored or sent to SLSU.</p>
-        <button type="button" id="apply-reset-btn" class="btn">
-          <span class="btn-label" data-text="Done"><span>Done</span></span>
-        </button>
+        <h4>Thank You, <span id="confirm-applicant-name">Applicant</span>!</h4>
+        <p>You have completed the prototype application flow as an <strong id="confirm-applicant-type">Incoming first-year</strong> applicant. No personal information has been submitted to SLSU.</p>
+        <button type="button" id="apply-reset-btn" class="btn">Done</button>
       </div>
     </div>
   </div>
