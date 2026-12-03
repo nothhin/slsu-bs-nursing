@@ -2128,3 +2128,117 @@ main {
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   BSN-Native Below-the-Fold Redesign (100% Distinct from BS Architecture)
+   ========================================================================== */
+.bsn-sec { padding: 88px 0; border-bottom: 1px solid var(--line); }
+.bsn-sec-mint { background: #ebf2f1; }
+.bsn-sec-white { background: var(--white); }
+.bsn-sec-navy { background: var(--navy); color: var(--white); border-bottom: 0; }
+.bsn-sec-navy .eyebrow { color: var(--ink-on-navy-70); }
+.bsn-sec-navy .eyebrow b { color: var(--teal-light); }
+
+.bsn-h2 {
+  font-family: var(--display); font-weight: 900;
+  font-size: clamp(32px, 3.8vw, 52px); line-height: 1.06; letter-spacing: -0.03em;
+  color: var(--navy); margin-top: 12px; text-wrap: balance;
+}
+.bsn-sec-navy .bsn-h2 { color: var(--white); }
+.bsn-sec-navy .bsn-h2 .accent { color: var(--teal-light); }
+
+.bsn-sec-top { display: flex; justify-content: space-between; align-items: end; gap: 36px; margin-bottom: 44px; flex-wrap: wrap; }
+.bsn-sec-sub { max-width: 44ch; font-size: 16px; color: var(--ink-2); text-align: justify; hyphens: auto; }
+.bsn-sec-navy .bsn-sec-sub { color: var(--ink-on-navy-78); }
+
+/* 01 · Program Overview */
+.bsn-ov-head { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; align-items: center; margin-bottom: 44px; }
+.bsn-lead { margin-top: 18px; font-size: 16px; line-height: 1.68; color: var(--ink-2); text-align: justify; hyphens: auto; }
+.bsn-ov-photo { border-radius: 16px; overflow: hidden; background: var(--white); border: 1px solid var(--line); padding: 10px; }
+.bsn-ov-photo img { width: 100%; height: 310px; object-fit: cover; border-radius: 10px; }
+.bsn-ov-photo figcaption { padding: 10px 4px 2px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+
+.bsn-care-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.bsn-care-card { padding: 28px; border-radius: 14px; background: var(--white); border: 1px solid var(--line); }
+.bsn-pill-tag { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--teal-12); color: var(--teal); font-family: var(--display); font-size: 11px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 12px; }
+.bsn-care-card h3 { font-family: var(--display); font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+.bsn-care-card p { font-size: 15px; color: var(--ink-2); text-align: justify; hyphens: auto; }
+
+/* 02 · 4-Year Stepper */
+.bsn-stepper { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.bsn-step { padding: 28px 24px; border-radius: 14px; background: var(--paper); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; }
+.bsn-step-num { width: 42px; height: 42px; border-radius: 50%; background: var(--navy); color: var(--teal-light); font-family: var(--display); font-size: 14px; font-weight: 800; display: grid; place-items: center; }
+.bsn-step span { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); }
+.bsn-step h3 { font-family: var(--display); font-size: 19px; font-weight: 800; color: var(--navy); line-height: 1.2; }
+.bsn-step p { font-size: 14px; color: var(--ink-2); text-align: justify; hyphens: auto; }
+
+/* 03 · 2x2 Curriculum Grid */
+.bsn-pillars-2x2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.bsn-pcard {
+  padding: 32px; border-radius: 14px; background: var(--white);
+  border: 1px solid var(--line); border-left: 4px solid var(--teal);
+  transition: transform 0.25s var(--ease-out), border-color 0.25s;
+}
+.bsn-pcard:hover { transform: translateY(-3px); border-color: var(--navy); }
+.bsn-pnum { display: inline-block; font-family: var(--display); font-size: 11px; font-weight: 800; letter-spacing: 0.08em; color: var(--teal); margin-bottom: 8px; }
+.bsn-pcard h3 { font-family: var(--display); font-size: 22px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+.bsn-pcard p { font-size: 15px; color: var(--ink-2); text-align: justify; hyphens: auto; }
+
+/* 04 · Interactive Career Pathway Explorer */
+.bsn-path-wrap { display: grid; grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 32px; align-items: stretch; }
+.bsn-path-list { display: grid; gap: 12px; }
+.bsn-path-btn {
+  text-align: left; padding: 22px 24px; border-radius: 12px;
+  border: 1px solid var(--line-dark); background: rgba(255, 255, 255, 0.04);
+  transition: background-color 0.25s, border-color 0.25s;
+}
+.bsn-path-btn:hover { background: rgba(255, 255, 255, 0.08); }
+.bsn-path-btn[aria-pressed="true"] { background: var(--navy-2); border-color: var(--teal-light); }
+.bsn-path-btn span { display: block; font-family: var(--display); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 4px; }
+.bsn-path-btn strong { display: block; font-family: var(--display); font-size: 20px; font-weight: 800; color: var(--white); }
+
+.bsn-path-stage { border-radius: 14px; overflow: hidden; border: 1px solid var(--line-dark); background: var(--navy-2); display: flex; flex-direction: column; }
+.bsn-path-stage img { width: 100%; height: 240px; object-fit: cover; }
+.bsn-path-body { padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.bsn-path-body h3 { font-family: var(--display); font-size: 24px; font-weight: 800; color: var(--white); }
+.bsn-path-body p { font-size: 15px; color: var(--ink-on-navy-78); text-align: justify; hyphens: auto; }
+.bsn-path-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.bsn-path-tags span { padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; background: rgba(76, 195, 193, 0.16); color: var(--teal-light); }
+
+/* 05 · Admissions Docket */
+.bsn-admit-box {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 44px; align-items: center;
+  padding: 40px; border-radius: 18px; background: #ebf2f1; border: 1px solid var(--line);
+}
+.bsn-req-list { margin-top: 20px; display: grid; gap: 8px; }
+.bsn-req-list li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 16px; font-weight: 500; color: var(--ink); }
+.bsn-req-list b { width: 26px; height: 26px; border-radius: 50%; background: var(--teal); color: var(--white); font-family: var(--display); font-size: 11px; font-weight: 800; display: grid; place-items: center; flex: none; }
+
+.bsn-admit-cta { padding: 36px; border-radius: 14px; background: var(--navy); color: var(--white); }
+.bsn-cta-kicker { display: block; font-family: var(--display); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 10px; }
+.bsn-admit-cta h3 { font-family: var(--display); font-size: 28px; font-weight: 800; line-height: 1.15; margin-bottom: 12px; }
+.bsn-admit-cta p { font-size: 15px; color: var(--ink-on-navy-78); margin-bottom: 24px; text-align: justify; hyphens: auto; }
+
+/* Clean Healthcare Footer */
+.bsn-footer { background: var(--navy); color: var(--ink-on-navy-78); padding: 56px 0 32px; font-size: 14px; }
+.bsn-footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 1fr); gap: 36px; padding-bottom: 32px; border-bottom: 1px solid var(--line-dark); }
+.bsn-footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.bsn-footer-brand img { width: 42px; height: 42px; background: var(--white); border-radius: 50%; padding: 2px; }
+.bsn-footer-brand strong { font-family: var(--display); font-size: 16px; font-weight: 800; color: var(--white); display: block; }
+.bsn-footer h4 { font-family: var(--display); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 12px; }
+.bsn-footer li { padding: 4px 0; }
+.bsn-footer a:hover { color: var(--teal-light); }
+.bsn-footer-values { padding: 18px 0; font-size: 12px; color: var(--ink-on-navy-60); border-bottom: 1px solid var(--line-dark); }
+.bsn-footer-base { padding-top: 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--ink-on-navy-60); }
+.bsn-footer-base a { color: var(--teal-light); font-weight: 700; }
+
+@media (max-width: 1080px) {
+  .bsn-ov-head, .bsn-path-wrap, .bsn-admit-box, .bsn-footer-grid { grid-template-columns: minmax(0, 1fr); }
+  .bsn-stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bsn-care-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .bsn-sec { padding: 60px 0; }
+  .bsn-care-grid, .bsn-stepper, .bsn-pillars-2x2 { grid-template-columns: minmax(0, 1fr); }
+  .bsn-admit-box { padding: 24px 20px; }
+}

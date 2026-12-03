@@ -1,4 +1,4 @@
-﻿/* SLSU BS in Nursing — Interactive Prototype Engine */
+/* SLSU BS in Nursing — Interactive Prototype Engine */
 (function () {
   'use strict';
 
@@ -12,6 +12,7 @@
   initTabs();
   initPillarHover();
   initStageSwitcher();
+  initCareerExplorer();
   initJourneyAccordion();
   initMobileMenu();
   initApplyModal();
@@ -183,6 +184,24 @@
           if (title) title.textContent = btn.getAttribute('data-stage-title');
           img.classList.remove('is-fading');
         }, 160);
+      });
+    });
+  }
+
+  function initCareerExplorer() {
+    const img = document.getElementById('bsn-career-img');
+    const title = document.getElementById('bsn-career-title');
+    const desc = document.getElementById('bsn-career-desc');
+    const tags = document.getElementById('bsn-career-tags');
+    const btns = document.querySelectorAll('[data-career-title]');
+    if (!img || !btns.length) return;
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        title.textContent = btn.getAttribute('data-career-title');
+        desc.textContent = btn.getAttribute('data-career-desc');
+        img.src = btn.getAttribute('data-career-img');
+        tags.innerHTML = btn.getAttribute('data-career-tags').split('|').map((t) => `<span>${t}</span>`).join('');
       });
     });
   }
